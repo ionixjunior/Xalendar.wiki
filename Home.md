@@ -7,3 +7,5 @@ In this wiki, you will know how to use and customize the component.
 * [[Changing month|3.-Changing-month]]
 * [[Selecting day|4.-Selecting-day]]
 * [[Themes|5.-Themes]]
+  * [[Built-in themes|5.1-Built-in-themes]]
+  * [[Custom themes|5.2-Custom-themes]]
